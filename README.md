@@ -4,7 +4,7 @@ Record your lessons and Scribo turns them into **notes, flashcards and practice 
 
 ## ⬇️ Download (Android)
 
-### **[Download Scribo](https://github.com/Trendervibez/scribo-download/releases/latest/download/scribo.apk)**
+### **[Download Scribo](https://github.com/Trendervibez/scribo-download/raw/main/scribo.apk)**
 
 1. Tap the link above to download **scribo.apk**.
 2. Open the file and tap **Install**.
