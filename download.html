@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Download Scribo</title>
+<link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<script>
+  // ===== EDIT THIS LINE: the link to your Android app file (.apk) =====
+  window.APK_URL = 'https://github.com/Trendervibez/scribo-download/raw/main/scribo.apk';
+</script>
+<style>
+body{margin:0;background:#07090f;color:#e9ecf5;font:17px/1.55 Inter,system-ui,sans-serif}
+main{max-width:620px;margin:0 auto;padding:48px 22px 64px}
+h1{font:700 clamp(34px,7vw,48px)/1.05 "Space Grotesk",sans-serif;color:#fff;margin:18px 0 12px}
+p{color:#aab1c7}
+.ok{display:inline-block;background:#141a0c;border:1px solid #2f3d14;color:#c9f86a;border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;border-radius:16px;background:#5ee4ff;color:#07090f;font-weight:600;font-size:18px;text-decoration:none;margin:28px 0}
+ol{padding-left:22px;display:grid;gap:14px}ol li{color:#e9ecf5}ol small{display:block;color:#7d859e}
+.ref{background:#111522;border:1px solid #1f2638;border-radius:16px;padding:16px;margin-top:24px;display:none}
+.ref b{color:#c9f86a;letter-spacing:2px}
+</style>
+</head>
+<body>
+<main>
+  <span class="ok">✓ Payment received — thank you!</span>
+  <h1>Download Scribo</h1>
+  <p>Your purchase is linked to the email you paid with. Use that same email when you create your account in the app.</p>
+  <a class="btn" id="apk" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download for Android</a>
+  <ol>
+    <li>Tap <b>Download for Android</b> and open the file when it finishes.<small>Bookmark this page in case you need it again.</small></li>
+    <li>If your phone asks, tap <b>Settings → Allow from this source</b>, then go back and tap <b>Install</b>.<small>This shows once because Scribo isn't from the Play Store yet.</small></li>
+    <li>Open Scribo, tap <b>Create account</b>, and use the <b>same email</b> you paid with.</li>
+    <li>Enjoy 7 days of Scribo Pro free.</li>
+  </ol>
+  <div class="ref" id="ref">Got an invite code? Enter <b id="refcode"></b> when you sign up for 7 extra free days.</div>
+</main>
+<script>
+{
+  document.getElementById('apk').href = window.APK_URL;
+  let r = ''; try { r = localStorage.getItem('scribo_ref') || ''; } catch {}
+  if (r) { document.getElementById('refcode').textContent = r; document.getElementById('ref').style.display = 'block'; }
+}
+</script>
+</body>
+</html>
