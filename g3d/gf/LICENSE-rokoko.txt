@@ -1,0 +1,3 @@
+Golf animation comes from Rokoko's free motion-capture sports pack (https://www.rokoko.com/resources),
+recorded on the Mixamo skeleton and supplied by the project owner. Trimmed, converted to glTF and used
+inside the Scribo app. Not for redistribution as a standalone asset pack.
