@@ -1,0 +1,2 @@
+Basketball animations (Dribble; Jump Shot and Layup to follow) are Mixamo animations (https://www.mixamo.com), supplied by the project owner.
+Converted to glTF (skeleton only, Hips x/z zeroed) and used inside the Scribo app. Not for redistribution as a standalone asset pack.
